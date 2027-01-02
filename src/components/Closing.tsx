@@ -122,7 +122,7 @@ export default function Closing() {
             <T v={{ en: "Stop Losing $400+/mo on 12% Platform Fees", zh: "别再让 12% 平台抽成吞噬你的现金流" }} />
           </h3>
           <p className="text-xs md:text-sm opacity-80 max-w-3xl mb-4 leading-relaxed">
-            <T v={{ en: "After 30 days testing 83 live tools across 180 runs, however, step 1 is owning checkout: we open-sourced all 83 MCP/x402 APIs and bundled 81 self-hosted kits ($59 vs $1,739, save $1,680) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.", zh: "经过 30 天 180 轮实测 83 款在线工具，但是闭源工具依然锁死利润，所以第 1 步是把收银台收归自有：我们打包交付 83 个 MCP/x402 接口、81 套自托管源码包（$59 对比 $1,739，立省 $1,680）与 18 万字《现实主权》数字版（¥99 / $29），利润 100% 归你。" }} />
+            <T v={{ en: "After 30 days testing 135 live tools across 180 runs, however, step 1 is owning checkout: we open-sourced all 135 MCP/x402 APIs and bundled 133 self-hosted kits ($59 vs $2,727, save $2,668) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.", zh: "经过 30 天 180 轮实测 83 款在线工具，但是闭源工具依然锁死利润，所以第 1 步是把收银台收归自有：我们打包交付 135 个 MCP/x402 接口、133 套自托管源码包（$59 对比 $2,727，立省 $2,668）与 18 万字《现实主权》数字版（¥99 / $29），利润 100% 归你。" }} />
           </p>
           <div className="grid sm:grid-cols-2 gap-3 mb-3">
             <a href="https://psyverse.fun/pay?src=quantum-reality&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-xl p-4 border border-current/25 hover:opacity-90 transition-opacity">
@@ -130,13 +130,14 @@ export default function Closing() {
               <div className="text-sm md:text-base font-semibold mt-1"><T v={{ en: "Reality Sovereignty Digital Edition →", zh: "《现实主权》五卷本数字自贩机 →" }} /></div>
             </a>
             <a href="https://psyverse.fun/pay?src=quantum-reality&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl p-4 border border-current/25 hover:opacity-90 transition-opacity">
-              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65"><T v={{ en: "PRODUCTION BUNDLE · $59 VS $1,739 (SAVE $1,680)", zh: "生产源码合辑 · $59 对比 $1,739（省 $1,680）" }} /></div>
-              <div className="text-sm md:text-base font-semibold mt-1"><T v={{ en: "Sovereign AI Hub (83 Tools · 81 Kits) →", zh: "Sovereign AI Hub（83 工具 · 81 源码包）→" }} /></div>
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65"><T v={{ en: "PRODUCTION BUNDLE · $59 VS $2,727 (SAVE $2,668)", zh: "生产源码合辑 · $59 对比 $2,727（省 $2,668）" }} /></div>
+              <div className="text-sm md:text-base font-semibold mt-1"><T v={{ en: "Sovereign AI Hub (135 Tools · 133 Kits) →", zh: "Sovereign AI Hub（135 工具 · 133 源码包）→" }} /></div>
             </a>
           </div>
           <div className="flex flex-wrap gap-5 font-mono text-xs opacity-75">
-            <a href="https://sovereign-ai.psyverse.fun/?src=quantum-reality" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4"><T v={{ en: "83 Live MCP/x402 Tools ↗", zh: "83 款在线 MCP/x402 工具 ↗" }} /></a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=quantum-reality" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4"><T v={{ en: "135 Live MCP/x402 Tools ↗", zh: "83 款在线 MCP/x402 工具 ↗" }} /></a>
             <a href="https://ai-for-money.psyverse.fun/?src=quantum-reality" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4"><T v={{ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" }} /></a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=quantum-reality&tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">⚡ $9 Top-5 Starter Pack ↗</a>
             <a href="https://psyverse.fun/payment?src=quantum-reality" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4"><T v={{ en: "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗", zh: "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" }} /></a>
           </div>
         </div>
